@@ -1,0 +1,7 @@
+stylelint.config.js
+tsconfig.json
+tsconfig.app.json
+postcss.config.js
+# Ігноруй стилі в ESLint, якщо вони конфліктують
+*.css
+*.scss
